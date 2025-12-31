@@ -1,4 +1,4 @@
-# MERN E-Commerce 
+# Reactify
 MERN E-Commerce is an innovative online shopping platform built using the MERN stack, 
 which stands for MongoDB, Express.js, React, and Node.js. It's a comprehensive solution 
 that enables businesses to set up and manage their online stores with ease while providing 
